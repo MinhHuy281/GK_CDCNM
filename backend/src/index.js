@@ -12,9 +12,9 @@ app.use(express.json());
 
 function aboutPayload() {
   return {
-    fullName: process.env.STUDENT_NAME || "Nguyen Van A",
-    studentId: process.env.STUDENT_ID || "22110000",
-    className: process.env.STUDENT_CLASS || "CDCNM",
+    fullName: process.env.STUDENT_NAME || "Võ Minh Huy",
+    studentId: process.env.STUDENT_ID || "2251220049",
+    className: process.env.STUDENT_CLASS || "22CT1",
     appName: APP_NAME,
   };
 }

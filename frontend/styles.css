@@ -127,6 +127,16 @@ pre {
   color: #46362d;
 }
 
+.profile-box {
+  display: grid;
+  gap: 0.5rem;
+  color: #2f1e15;
+}
+
+.profile-box p {
+  margin: 0;
+}
+
 @media (max-width: 640px) {
   .todo-form {
     flex-direction: column;

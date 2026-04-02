@@ -2,7 +2,9 @@ const todoListEl = document.getElementById("todo-list");
 const todoForm = document.getElementById("todo-form");
 const todoInput = document.getElementById("todo-input");
 const healthEl = document.getElementById("health-json");
-const aboutEl = document.getElementById("about-json");
+const aboutNameEl = document.getElementById("about-name");
+const aboutIdEl = document.getElementById("about-id");
+const aboutClassEl = document.getElementById("about-class");
 
 async function api(path, options = {}) {
   const response = await fetch(`/api${path}`, {
@@ -79,7 +81,9 @@ async function loadMeta() {
   ]);
 
   healthEl.textContent = JSON.stringify(health, null, 2);
-  aboutEl.textContent = JSON.stringify(about, null, 2);
+  aboutNameEl.textContent = about.fullName;
+  aboutIdEl.textContent = about.studentId;
+  aboutClassEl.textContent = about.className;
 }
 
 todoForm.addEventListener("submit", async (event) => {
