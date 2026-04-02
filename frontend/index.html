@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo DevOps App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card hero">
+        <h1>Todo Manager</h1>
+        <p>Track tasks from a Backend API backed by PostgreSQL.</p>
+      </section>
+
+      <section class="card">
+        <form id="todo-form" class="todo-form">
+          <input id="todo-input" type="text" placeholder="Add a new task..." maxlength="200" required />
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="section-title">Task List</div>
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
+
+      <section class="card info-grid">
+        <div>
+          <h2>Health</h2>
+          <pre id="health-json">Loading...</pre>
+        </div>
+        <div>
+          <h2>About</h2>
+          <pre id="about-json">Loading...</pre>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
